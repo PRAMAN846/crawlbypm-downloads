@@ -11,6 +11,16 @@ This repository only holds the installers. Get the newest version here:
 
 What's new in each version: [Releases](https://github.com/PRAMAN846/crawlbypm-downloads/releases).
 
-**First launch**
-- Mac: open the `.dmg`, drag **Crawl by PM** into Applications, then right-click the app → **Open**.
-- Windows: if "Windows protected your PC" appears, click **More info → Run anyway**.
+**Mac, first launch (once):**
+1. Open the `.dmg` and drag **Crawl by PM** into **Applications**.
+2. Open the app. macOS says it can't verify the developer: click **Done**.
+3. Open **System Settings → Privacy & Security**, scroll down to **Security** and click **Open Anyway** next to Crawl by PM, then confirm with your password.
+
+From then on it opens normally. (The app isn't signed with an Apple Developer certificate yet.)
+
+If macOS ever says the app "is damaged", run this in Terminal, then open it again:
+```
+xattr -cr "/Applications/Crawl by PM.app"
+```
+
+**Windows:** if "Windows protected your PC" appears, click **More info → Run anyway**.
