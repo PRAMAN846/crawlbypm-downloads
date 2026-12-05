@@ -1,6 +1,6 @@
 # Crawl by PM: downloads
 
-Technical SEO crawler for Mac and Windows: raw vs JavaScript-rendered audits, 200+ checks, built-in AI assistant.
+Technical SEO crawler for Mac and Windows: raw vs JavaScript-rendered audits, 200+ checks, works with Claude, Codex and ChatGPT desktop apps.
 
 This repository only holds the installers. Get the newest version here:
 
